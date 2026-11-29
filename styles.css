@@ -157,3 +157,9 @@ footer .wrap::after{content:"Funes - Argentina"}
 .fundador-foto .firma strong{font-family:'Fraunces',Georgia,serif;font-size:22px;font-weight:500;color:var(--abeto);line-height:1.2}
 .fundador-foto .firma span{font-size:13px;color:var(--piedra);line-height:1.45}
 @media(max-width:820px){.fundador{grid-template-columns:1fr;gap:32px}.fundador-foto{position:static;order:-1;max-width:360px}}
+
+/* Detalle desplegable de soluciones */
+.sol-mas summary{cursor:pointer;margin-top:12px;font-weight:600;font-size:15px;color:var(--salvia)}
+.sol-mas p{margin-top:10px}
+.tarjeta.sol .sol-mas .sol-pregunta{font-style:italic;border-top:1px solid var(--piedra);padding-top:10px}
+.sol-grid:has(.sol-mas[open]){align-items:start}
