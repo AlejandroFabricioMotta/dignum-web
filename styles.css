@@ -241,3 +241,9 @@ footer .wrap::after{content:"Funes - Argentina"}
 @media(max-width:360px){#blog .tres{grid-template-columns:1fr !important}}
 .grupo>summary h4{min-width:0;overflow-wrap:anywhere}
 @media(max-width:360px){.grupo>summary{gap:10px}.grupo>summary h4{font-size:18px}.grupo>summary span{font-size:12px}}
+
+/* Botón del menú: texto completo en pantallas anchas y corto en las angostas */
+.menu a{white-space:nowrap}
+.menu .corto{display:none}
+@media(max-width:1180px){.menu .largo{display:none}.menu .corto{display:inline}}
+@media(min-width:1181px){.menu{gap:20px}}
