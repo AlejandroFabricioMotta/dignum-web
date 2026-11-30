@@ -189,3 +189,55 @@ footer .wrap::after{content:"Funes - Argentina"}
 @media(max-width:900px){.form-box{padding:28px 20px;border-radius:18px}.form-verbos{grid-template-columns:1fr}}
 @media(max-width:640px){.form-grid{grid-template-columns:1fr}}
 @media(min-width:901px) and (max-width:1060px){.menu{gap:13px;font-size:13.5px}.menu .btn{padding:8px 13px;font-size:13.5px}.menu .idiomas{gap:6px;margin-left:0}}
+
+/* Portada, puertas de entrada y bloques educativos */
+.portada h1{font-size:clamp(38px,4.8vw,60px)}
+.puertas{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.puerta{display:flex;flex-direction:column;align-items:flex-start;background:var(--hueso);border-top:5px solid var(--brasa);scroll-margin-top:96px}
+.tarjeta.puerta p{margin-bottom:14px}
+.tarjeta.puerta p.clave{color:var(--abeto);font-size:20px;font-weight:600;line-height:1.45}
+.puerta .btn{margin-top:auto}
+.definicion{font-family:'Fraunces',Georgia,serif;font-size:clamp(22px,2.4vw,28px);line-height:1.4;max-width:880px;border-left:4px solid var(--brasa);padding-left:20px;margin-bottom:32px}
+.cuatro{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:20px;counter-reset:q}
+.cuatro li{counter-increment:q;background:var(--blanco);border:1px solid var(--borde);border-radius:14px;padding:22px}
+.cuatro li::before{content:counter(q);display:block;font-family:'Fraunces',Georgia,serif;color:var(--brasa);font-size:30px;line-height:1.1;margin-bottom:6px}
+.cuatro b{display:block;line-height:1.35;margin-bottom:6px}
+.cuatro span{display:block;color:var(--piedra);font-size:16px}
+.problemas{display:grid;grid-template-columns:repeat(6,1fr);gap:20px}
+.problema{grid-column:span 2;display:flex;flex-direction:column;text-decoration:none;background:var(--hueso);padding:26px;transition:.15s}
+.problema:nth-child(n+4){grid-column:span 3}
+.problema:hover{border-color:var(--brasa)}
+.tarjeta.problema h3{font-size:22px}
+.problema span{margin-top:auto;padding-top:14px;font-weight:600;font-size:16px;color:var(--brasa-texto)}
+#como-trabajamos .pasos{margin-top:16px}
+
+/* Contenido desplegable ("Ver más") */
+.mas>summary{display:inline-block;cursor:pointer;list-style:none;font-weight:600;font-size:16px;border:1.5px solid currentColor;border-radius:999px;padding:12px 24px;margin-top:32px}
+.mas>summary::-webkit-details-marker,.grupo>summary::-webkit-details-marker{display:none}
+.mas>summary::after{content:" +"}
+.mas[open]>summary{margin-bottom:28px}
+.mas[open]>summary::after{content:" −"}
+#filosofia .mas .dos:first-of-type{margin-top:8px}
+.form-box .mas>.form-grid{margin-top:0}
+.grupo{border-top:1px solid var(--piedra);scroll-margin-top:90px}
+.grupo:first-of-type{margin-top:28px}
+.grupo>summary{display:flex;align-items:center;gap:16px;cursor:pointer;list-style:none;padding:20px 0}
+.grupo>summary h4{font-family:'Fraunces',Georgia,serif;font-weight:500;font-size:22px;line-height:1.25;flex:1}
+.grupo>summary span{font-size:14px;color:var(--salvia);white-space:nowrap}
+.grupo>summary::after{content:"+";font-size:26px;line-height:1;color:var(--brasa);width:20px;text-align:center}
+.grupo[open]>summary::after{content:"−"}
+.grupo>.sol-grid{padding-bottom:28px}
+.faq{border-top:1px solid var(--borde);max-width:860px}
+.faq summary{cursor:pointer;padding:20px 0;font-family:'Fraunces',Georgia,serif;font-size:22px;line-height:1.3}
+.faq p{padding-bottom:22px;color:var(--piedra)}
+.faq a{color:var(--brasa-texto)}
+
+@media(max-width:1000px){.cuatro{grid-template-columns:1fr 1fr}}
+@media(max-width:900px){.puertas{grid-template-columns:1fr}.problema,.problema:nth-child(n+4){grid-column:1/-1}}
+@media(max-width:640px){.cuatro{grid-template-columns:1fr}}
+#filosofia .fundador{margin-bottom:0}
+.tarjeta img.srv-ico{height:92px !important}
+@media(max-width:640px){#como-trabajamos .pasos{grid-template-columns:1fr}}
+@media(max-width:360px){#blog .tres{grid-template-columns:1fr !important}}
+.grupo>summary h4{min-width:0;overflow-wrap:anywhere}
+@media(max-width:360px){.grupo>summary{gap:10px}.grupo>summary h4{font-size:18px}.grupo>summary span{font-size:12px}}
