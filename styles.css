@@ -247,3 +247,4 @@ footer .wrap::after{content:"Funes - Argentina"}
 .menu .corto{display:none}
 @media(max-width:1180px){.menu .largo{display:none}.menu .corto{display:inline}}
 @media(min-width:1181px){.menu{gap:20px}}
+.tarjeta p.aliado{margin-top:16px;padding-top:12px;border-top:1px solid var(--borde);font-size:13px}
