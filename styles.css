@@ -266,3 +266,9 @@ footer .wrap::after{content:"Funes - Argentina"}
 .form-libro .eyebrow{color:var(--brasa-texto);font-size:14px;margin-bottom:10px}
 .form-libro .form-libro-sub{color:var(--abeto);font-weight:600}
 @media(max-width:700px){.form-libro{grid-template-columns:1fr;gap:20px;padding:24px 20px}.form-libro img{max-width:240px;margin:0 auto}}
+
+/* Texto e imagen en la sección Formación */
+.form-intro{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:36px;align-items:center;margin-bottom:40px}
+.form-box .form-intro .intro{margin:0;max-width:none}
+.form-intro img{display:block;width:100%;height:auto;border-radius:16px}
+@media(max-width:900px){.form-intro{grid-template-columns:1fr;gap:24px}}
