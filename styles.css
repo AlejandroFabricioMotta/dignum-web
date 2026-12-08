@@ -256,3 +256,13 @@ footer .wrap::after{content:"Funes - Argentina"}
 @media(min-width:1181px){.menu{gap:17px}.idiomas{gap:8px;margin-left:0}}
 @media(max-width:400px){nav.wrap{padding:0 14px;gap:6px}.marca{font-size:19px;gap:5px}.marca svg{width:26px;height:26px;flex:none}.menu{gap:6px}.idiomas{gap:4px}.menu .idiomas a.bandera{width:22px;height:22px}.menu .btn{padding:8px 10px;font-size:12px}}
 @media(max-width:360px){nav.wrap{padding:0 10px}.marca{font-size:18px}.marca svg{width:24px;height:24px}.menu .btn{padding:8px;font-size:11.5px}}
+
+/* Libro en la sección Formación */
+.form-libro{display:grid;grid-template-columns:minmax(0,280px) 1fr;gap:40px;align-items:center;background:var(--blanco);border:1px solid var(--borde);border-radius:16px;padding:32px 40px;margin-bottom:36px}
+.form-libro img{display:block;width:100%;height:auto}
+.form-libro h3{font-size:30px;margin-bottom:6px}
+.form-libro p{color:var(--piedra);font-size:17px;margin-bottom:14px}
+.form-libro p:last-child{margin-bottom:0}
+.form-libro .eyebrow{color:var(--brasa-texto);font-size:14px;margin-bottom:10px}
+.form-libro .form-libro-sub{color:var(--abeto);font-weight:600}
+@media(max-width:700px){.form-libro{grid-template-columns:1fr;gap:20px;padding:24px 20px}.form-libro img{max-width:240px;margin:0 auto}}
