@@ -14,6 +14,22 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css?v=20261208b">
+<style>
+.portada{padding:56px 0}
+.panel.areas{padding:28px 32px;gap:12px}
+.panel.areas .areas-titulo{font-weight:600;font-size:20px}
+.panel.areas ol{gap:10px}
+.panel.areas li{padding-top:10px}
+.panel.areas b{display:block;font-weight:600}
+.panel.areas small{display:block;font-size:15px;line-height:1.4;color:var(--salvia)}
+.reparto{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.reparto ul{padding-left:20px;line-height:1.9}
+.principios{margin-top:28px;font-weight:600}
+.pregunta-precio{margin-top:32px;background:var(--abeto);color:var(--hueso);border-radius:16px;padding:28px}
+.pregunta-precio p{font-size:21px;margin-bottom:6px}
+.pregunta-precio small{font-size:16px;color:var(--salvia)}
+@media(max-width:760px){.reparto{grid-template-columns:1fr}}
+</style>
 </head>
 <body>
 
@@ -39,24 +55,38 @@
 <div class="portada">
   <div class="wrap">
     <div>
-      <p class="eyebrow">Personas e IA, con dignidad</p>
-      <h1>Automatice con IA sin descuidar a su gente.</h1>
-      <p class="bajada">Pasamos tareas repetitivas a agentes de IA y preparamos a su equipo para dirigirlos. Usted decide qué se automatiza.</p>
+      <p class="eyebrow">Automatización de oficinas y departamentos con IA</p>
+      <h1>Crezca sin multiplicar su personal.</h1>
+      <p class="bajada">Los agentes de IA hacen lo rutinario. Su equipo los dirige y dedica más tiempo a sus clientes, sus proveedores y los valores de su empresa. Usted decide qué se automatiza.</p>
       <div class="botones">
         <a class="btn solido" href="#reducir">Necesito reducir costos</a>
         <a class="btn borde" href="#innovar">Quiero innovar con mi equipo</a>
       </div>
     </div>
-    <div class="panel">
-      <svg viewBox="0 0 64 64" role="img" aria-label="Logo de Dignum: un círculo que representa a la persona y un cuadrado que representa al agente de IA, con el trabajo compartido en el medio"><defs><clipPath id="m2"><circle cx="24" cy="32" r="18"/></clipPath></defs><circle cx="24" cy="32" r="18" fill="#F4F1EA"/><rect x="22" y="14" width="36" height="36" rx="7" fill="none" stroke="#F4F1EA" stroke-width="2.5"/><rect x="22" y="14" width="36" height="36" rx="7" fill="#D9633B" clip-path="url(#m2)"/></svg>
+    <div class="panel areas">
+      <p class="areas-titulo">¿Qué áreas automatizamos?</p>
       <ol>
-        <li><span>01</span>La dignidad de la persona va primero.</li>
-        <li><span>02</span>Ninguna automatización sin plan de transición.</li>
-        <li><span>03</span>Supervisión humana, siempre.</li>
+        <li><span>01</span><div><b>Marketing y Ventas</b><small>Consultas, seguimientos y propuestas</small></div></li>
+        <li><span>02</span><div><b>Compras</b><small>Pedidos, cotizaciones y entregas</small></div></li>
+        <li><span>03</span><div><b>Calidad</b><small>Documentos, reclamos e indicadores</small></div></li>
+        <li><span>04</span><div><b>Recursos Humanos</b><small>Legajos, currículums y consultas</small></div></li>
+        <li><span>05</span><div><b>Administración y Contabilidad</b><small>Facturas, cobranzas y conciliaciones</small></div></li>
       </ol>
     </div>
   </div>
 </div>
+
+<section id="personas-y-agentes" class="blanca">
+  <div class="wrap">
+    <h2>Automatizamos lo rutinario. Humanizamos el trabajo.</h2>
+    <div class="reparto">
+      <div class="tarjeta"><h3>Los agentes de IA</h3><ul><li>Responden consultas frecuentes</li><li>Cargan y ordenan datos</li><li>Preparan borradores, informes y avisos</li></ul></div>
+      <div class="tarjeta"><h3>Las personas</h3><ul><li>Educan, supervisan y corrigen a los agentes</li><li>Cuidan la relación con clientes y proveedores</li><li>Deciden y velan por los valores de la empresa</li></ul></div>
+    </div>
+    <p class="principios">La dignidad de la persona va primero · Ninguna automatización sin plan de transición · Supervisión humana, siempre.</p>
+    <div class="pregunta-precio"><p>¿En los últimos dos años pudo subir sus precios tanto como subieron sus costos?</p><small>Si la respuesta es no, conversemos sobre cómo producir más con su mismo equipo.</small></div>
+  </div>
+</section>
 
 <section id="punto-de-partida" class="blanca">
   <div class="wrap">
