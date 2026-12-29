@@ -14,6 +14,22 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/styles.css?v=20261208b">
+<style>
+.portada{padding:56px 0}
+.panel.areas{padding:28px 32px;gap:12px}
+.panel.areas .areas-titulo{font-weight:600;font-size:20px}
+.panel.areas ol{gap:10px}
+.panel.areas li{padding-top:10px}
+.panel.areas b{display:block;font-weight:600}
+.panel.areas small{display:block;font-size:15px;line-height:1.4;color:var(--salvia)}
+.reparto{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.reparto ul{padding-left:20px;line-height:1.9}
+.reparto-principios{margin-top:28px;font-weight:600;max-width:none}
+.pregunta-precio{margin-top:32px;background:var(--abeto);color:var(--hueso);border-radius:16px;padding:28px}
+.pregunta-precio p{font-size:21px;margin-bottom:6px}
+.pregunta-precio small{font-size:16px;color:var(--salvia)}
+@media(max-width:760px){.reparto{grid-template-columns:1fr}}
+</style>
 </head>
 <body>
 
@@ -39,24 +55,38 @@
 <div class="portada">
   <div class="wrap">
     <div>
-      <p class="eyebrow">People and AI, with dignity</p>
-      <h1>Automate with AI without neglecting your people.</h1>
-      <p class="bajada">We hand repetitive tasks to AI agents and prepare your team to direct them. You decide what gets automated.</p>
+      <p class="eyebrow">AI automation for offices and departments</p>
+      <h1>Grow without multiplying your headcount.</h1>
+      <p class="bajada">AI agents handle the routine work. Your team directs them and spends more time on your customers, your suppliers and your company’s values. You decide what gets automated.</p>
       <div class="botones">
         <a class="btn solido" href="#reducir">I need to cut costs</a>
         <a class="btn borde" href="#innovar">I want to innovate with my team</a>
       </div>
     </div>
-    <div class="panel">
-      <svg viewBox="0 0 64 64" role="img" aria-label="Dignum logo: a circle representing the person and a square representing the AI agent, with shared work in the middle"><defs><clipPath id="m2"><circle cx="24" cy="32" r="18"/></clipPath></defs><circle cx="24" cy="32" r="18" fill="#F4F1EA"/><rect x="22" y="14" width="36" height="36" rx="7" fill="none" stroke="#F4F1EA" stroke-width="2.5"/><rect x="22" y="14" width="36" height="36" rx="7" fill="#D9633B" clip-path="url(#m2)"/></svg>
+    <div class="panel areas">
+      <p class="areas-titulo">Which areas do we automate?</p>
       <ol>
-        <li><span>01</span>A person's dignity comes first.</li>
-        <li><span>02</span>No automation without a transition plan.</li>
-        <li><span>03</span>Human oversight, always.</li>
+        <li><span>01</span><div><b>Marketing and Sales</b><small>Inquiries, follow-ups and proposals</small></div></li>
+        <li><span>02</span><div><b>Purchasing</b><small>Orders, quotes and deliveries</small></div></li>
+        <li><span>03</span><div><b>Quality</b><small>Documents, complaints and indicators</small></div></li>
+        <li><span>04</span><div><b>Human Resources</b><small>Employee files, résumés and questions</small></div></li>
+        <li><span>05</span><div><b>Administration and Accounting</b><small>Invoices, collections and reconciliations</small></div></li>
       </ol>
     </div>
   </div>
 </div>
+
+<section id="personas-y-agentes" class="blanca">
+  <div class="wrap">
+    <h2>We automate the routine. We humanize work.</h2>
+    <div class="reparto">
+      <div class="tarjeta"><h3>AI agents</h3><ul><li>Answer frequent questions</li><li>Enter and organize data</li><li>Prepare drafts, reports and reminders</li></ul></div>
+      <div class="tarjeta"><h3>People</h3><ul><li>Train, supervise and correct the agents</li><li>Look after relationships with customers and suppliers</li><li>Make decisions and uphold the company’s values</li></ul></div>
+    </div>
+    <p class="reparto-principios">A person’s dignity comes first · No automation without a transition plan · Human oversight, always.</p>
+    <div class="pregunta-precio"><p>Over the past two years, have you been able to raise your prices as much as your costs have risen?</p><small>If the answer is no, let’s talk about how to produce more with the same team.</small></div>
+  </div>
+</section>
 
 <section id="punto-de-partida" class="blanca">
   <div class="wrap">
